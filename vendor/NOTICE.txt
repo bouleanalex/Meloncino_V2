@@ -1,0 +1,14 @@
+Runtime di terze parti incluso senza modifiche
+
+Pyodide 0.27.7 — Mozilla Public License 2.0
+Licenza: pyodide/LICENSE
+Sorgenti e componenti upstream: https://github.com/pyodide/pyodide/tree/0.27.7
+Distribuzione originale: https://cdn.jsdelivr.net/pyodide/v0.27.7/full/
+
+CPython 3.12.7 — Python Software Foundation License e licenze incluse
+Licenza: pyodide/LICENSE.python
+Sorgenti: https://github.com/python/cpython/tree/v3.12.7
+
+Il runtime WebAssembly e la libreria standard sono distribuiti con le licenze
+dei rispettivi componenti, non con una nuova licenza dell'applicazione.
+Non sono installati pacchetti Python aggiuntivi.
