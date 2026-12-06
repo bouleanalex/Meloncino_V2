@@ -1,0 +1,1537 @@
+{
+  "version": 1,
+  "referenceNetRevision": 1,
+  "referenceGrossRevision": 1,
+  "selectedYear": 2026,
+  "selectedMonth": 11,
+  "years": {
+    "2026": {
+      "settings": {},
+      "months": {
+        "05": {
+          "settings": {
+            "usefulHours": "40",
+            "payRate": "11.41182",
+            "bonus": "0",
+            "paidHolidayHours": "0",
+            "unpaidHolidayHours": "0",
+            "assemblyHours": "0",
+            "assemblyIncludedHours": "0",
+            "medicalHours": "0",
+            "rolConversionHours": "0",
+            "deductionDays": "7",
+            "meal": "5.37",
+            "renewalIncrement": "0"
+          },
+          "actualNet": "351",
+          "actualGross": "456.47"
+        },
+        "06": {
+          "settings": {
+            "usefulHours": "168",
+            "payRate": "11.68638",
+            "bonus": "43.33",
+            "paidHolidayHours": "8",
+            "unpaidHolidayHours": "0",
+            "assemblyHours": "1",
+            "assemblyIncludedHours": "0",
+            "medicalHours": "0",
+            "rolConversionHours": "0",
+            "deductionDays": "30",
+            "meal": "1.79"
+          },
+          "actualNet": "1826",
+          "actualGross": "2377.01"
+        },
+        "07": {
+          "settings": {
+            "usefulHours": "176",
+            "payRate": "11.68638",
+            "bonus": "51.67",
+            "paidHolidayHours": "0",
+            "unpaidHolidayHours": "0",
+            "assemblyHours": "0",
+            "assemblyIncludedHours": "0",
+            "medicalHours": "2.5",
+            "rolConversionHours": "0",
+            "deductionDays": "31",
+            "meal": "0"
+          },
+          "actualNet": "2172",
+          "actualGross": "2860.18"
+        },
+        "08": {
+          "settings": {
+            "usefulHours": "176",
+            "payRate": "11.68638",
+            "bonus": "51.67",
+            "paidHolidayHours": "0",
+            "unpaidHolidayHours": "6.67",
+            "assemblyHours": "0",
+            "assemblyIncludedHours": "0",
+            "medicalHours": "0",
+            "rolConversionHours": "16",
+            "deductionDays": "31",
+            "meal": "0"
+          },
+          "actualNet": "2236",
+          "actualGross": "2920.59"
+        },
+        "09": {
+          "settings": {
+            "usefulHours": "176",
+            "payRate": "11.68638",
+            "bonus": "51.67",
+            "paidHolidayHours": "0",
+            "unpaidHolidayHours": "0",
+            "assemblyHours": "0",
+            "assemblyIncludedHours": "0",
+            "medicalHours": "0",
+            "rolConversionHours": "0",
+            "deductionDays": "29",
+            "meal": "0"
+          },
+          "actualNet": "2359",
+          "actualGross": "3043.06"
+        },
+        "10": {
+          "settings": {
+            "usefulHours": "168",
+            "payRate": "11.68638",
+            "bonus": "51.67",
+            "paidHolidayHours": "0",
+            "unpaidHolidayHours": "6.67",
+            "assemblyHours": "1",
+            "assemblyIncludedHours": "1",
+            "medicalHours": "0",
+            "rolConversionHours": "0",
+            "deductionDays": "31",
+            "meal": "0"
+          },
+          "actualNet": "1971",
+          "actualGross": "2562.78"
+        },
+        "11": {
+          "settings": {
+            "usefulHours": "160",
+            "unpaidHolidayHours": "13.34"
+          },
+          "actualNet": null,
+          "actualGross": null
+        },
+        "12": {
+          "settings": {
+            "usefulHours": "184",
+            "paidHolidayHours": "24"
+          },
+          "actualNet": null,
+          "actualGross": null
+        }
+      },
+      "days": {
+        "2026-05-25": {
+          "code": "0",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-05-26": {
+          "code": "0",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-05-27": {
+          "code": "0",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-05-28": {
+          "code": "0",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-05-29": {
+          "code": "0",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-05-30": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-05-31": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-01": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-02": {
+          "code": "H",
+          "hours": null,
+          "holiday": true,
+          "source": "observed"
+        },
+        "2026-06-03": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-04": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-05": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-06": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-07": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-08": {
+          "code": "3",
+          "hours": "7",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-09": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-10": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-11": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-12": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-13": {
+          "code": "C",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-14": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-15": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-16": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-17": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-18": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-19": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-20": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-21": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-22": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-23": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-24": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-25": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-26": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-27": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-28": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-29": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-06-30": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-01": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-02": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-03": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-04": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-05": {
+          "code": "C",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-06": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-07": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-08": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-09": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-10": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-11": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-12": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-13": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-14": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-15": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-16": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-17": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-18": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-19": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-20": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-21": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-22": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-23": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-24": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-25": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-26": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-27": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-28": {
+          "code": "1",
+          "hours": "5.5",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-29": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-30": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-07-31": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-01": {
+          "code": "C",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-02": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-03": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-04": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-05": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-06": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-07": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-08": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-09": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-10": {
+          "code": "F",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-11": {
+          "code": "F",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-12": {
+          "code": "F",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-13": {
+          "code": "F",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-14": {
+          "code": "F",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-15": {
+          "code": "R",
+          "hours": null,
+          "holiday": true,
+          "source": "observed"
+        },
+        "2026-08-16": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-17": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-18": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-19": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-20": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-21": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-22": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-23": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-24": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-25": {
+          "code": "C",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-26": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-27": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-28": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-29": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-30": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-08-31": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-01": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-02": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-03": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-04": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-05": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-06": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-07": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-08": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-09": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-10": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-11": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-12": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-13": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-14": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-15": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-16": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-17": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-18": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-19": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-20": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-21": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-22": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-23": {
+          "code": "C",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-24": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-25": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-26": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-27": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-28": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-29": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-09-30": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-01": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-02": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-03": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-04": {
+          "code": "H",
+          "hours": null,
+          "holiday": true,
+          "source": "observed"
+        },
+        "2026-10-05": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-06": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-07": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-08": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-09": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-10": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-11": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-12": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-13": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-14": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-15": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-16": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-17": {
+          "code": "C",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-18": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-19": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-20": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-21": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-22": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-23": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-24": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-25": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-26": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-27": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-28": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-29": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-30": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-10-31": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-01": {
+          "code": "H",
+          "hours": null,
+          "holiday": true,
+          "source": "observed"
+        },
+        "2026-11-02": {
+          "code": "1",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-03": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-04": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-05": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-06": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-07": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-08": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-09": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-10": {
+          "code": "3",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-11": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-12": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-13": {
+          "code": "C",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-14": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-15": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-16": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-17": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-18": {
+          "code": "2",
+          "hours": "8",
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-19": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-20": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "observed"
+        },
+        "2026-11-21": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-11-22": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-11-23": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-11-24": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-11-25": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-11-26": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-11-27": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-11-28": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-11-29": {
+          "code": "3",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-11-30": {
+          "code": "3",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-01": {
+          "code": "3",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-02": {
+          "code": "3",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-03": {
+          "code": "3",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-04": {
+          "code": "3",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-05": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-06": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-07": {
+          "code": "2",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-08": {
+          "code": "C",
+          "hours": null,
+          "holiday": true,
+          "source": "planned"
+        },
+        "2026-12-09": {
+          "code": "2",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-10": {
+          "code": "2",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-11": {
+          "code": "2",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-12": {
+          "code": "2",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-13": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-14": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-15": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-16": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-17": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-18": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-19": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-20": {
+          "code": "1",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-21": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-22": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-23": {
+          "code": "F",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-24": {
+          "code": "F",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-25": {
+          "code": "H",
+          "hours": null,
+          "holiday": true,
+          "source": "planned"
+        },
+        "2026-12-26": {
+          "code": "H",
+          "hours": null,
+          "holiday": true,
+          "source": "planned"
+        },
+        "2026-12-27": {
+          "code": "F",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-28": {
+          "code": "F",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-29": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-30": {
+          "code": "R",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        },
+        "2026-12-31": {
+          "code": "F",
+          "hours": null,
+          "holiday": false,
+          "source": "planned"
+        }
+      },
+      "rules": [],
+      "cycle": {
+        "name": "Personale · mattina → notte → pomeriggio",
+        "anchor": "2026-09-10",
+        "blocks": [
+          {
+            "code": "1",
+            "days": 6,
+            "hours": "8"
+          },
+          {
+            "code": "R",
+            "days": 2,
+            "hours": "0"
+          },
+          {
+            "code": "3",
+            "days": 6,
+            "hours": "8"
+          },
+          {
+            "code": "R",
+            "days": 2,
+            "hours": "0"
+          },
+          {
+            "code": "2",
+            "days": 6,
+            "hours": "8"
+          },
+          {
+            "code": "R",
+            "days": 2,
+            "hours": "0"
+          }
+        ]
+      },
+      "thirteenthPaymentMonth": 12
+    }
+  },
+  "cycles": [
+    {
+      "name": "Personale · mattina → notte → pomeriggio",
+      "anchor": "2026-09-10",
+      "blocks": [
+        {
+          "code": "1",
+          "days": 6,
+          "hours": "8"
+        },
+        {
+          "code": "R",
+          "days": 2,
+          "hours": "0"
+        },
+        {
+          "code": "3",
+          "days": 6,
+          "hours": "8"
+        },
+        {
+          "code": "R",
+          "days": 2,
+          "hours": "0"
+        },
+        {
+          "code": "2",
+          "days": 6,
+          "hours": "8"
+        },
+        {
+          "code": "R",
+          "days": 2,
+          "hours": "0"
+        }
+      ]
+    }
+  ]
+}

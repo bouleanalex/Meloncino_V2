@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#224d3a">
+  <meta name="description" content="Il tuo calendario turni e una stima trasparente della busta paga. Dati personali solo su questo dispositivo.">
+  <title>Meloncino · Turni e stipendio</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./updates.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+  <div class="app-shell">
+    <header class="app-header">
+      <a class="brand" href="#calendar" aria-label="Meloncino, calendario"><span class="brand-mark" aria-hidden="true">m.</span><span>meloncino</span></a>
+      <div class="header-actions"><span id="offline-state" class="connection" role="status">Avvio…</span><button id="install" class="button small" hidden>Installa</button><label class="year-select"><span class="sr-only">Anno selezionato</span><select id="year-select" aria-label="Anno selezionato" disabled></select></label><button id="new-year" class="icon-button" aria-label="Crea un anno" disabled>+</button><button id="delete-year" class="button small danger" disabled>Elimina anno</button></div>
+    </header>
+    <nav class="main-nav" aria-label="Sezioni principali">
+      <button data-section="calendar" class="nav-link active" aria-current="page"><span aria-hidden="true">▦</span>Calendario</button>
+      <button data-section="pay" class="nav-link"><span aria-hidden="true">€</span>Stipendio</button>
+      <button data-section="statistics" class="nav-link"><span aria-hidden="true">▥</span>Statistiche</button>
+      <button data-section="cycles" class="nav-link"><span aria-hidden="true">↻</span>Rotazioni</button>
+      <button data-section="settings" class="nav-link"><span aria-hidden="true">⚙</span>Parametri</button>
+    </nav>
+    <main id="main" tabindex="-1">
+      <div id="app-update" class="notice info app-update" role="status" hidden><span id="update-message">Aggiornamento pronto. Salva le modifiche o chiudi le finestre prima di aggiornare.</span><button id="reload-app" class="button small" type="button">Aggiorna app</button></div>
+      <div id="app-error" class="notice danger" role="alert" hidden></div>
+      <div id="engine-status" class="engine-status" role="status">Caricamento dei dati locali…</div>
+      <section id="section-calendar" class="section" aria-labelledby="calendar-title"><div class="section-heading"><h1 id="calendar-title">Calendario</h1><button id="batch-edit" class="button" disabled>Modifica più giorni</button></div><div id="calendar-content"></div></section>
+      <section id="section-pay" class="section" aria-labelledby="pay-title" hidden><div class="section-heading"><h1 id="pay-title">Stipendio</h1></div><div id="pay-content"></div></section>
+      <section id="section-statistics" class="section" aria-labelledby="statistics-title" hidden><div class="section-heading"><h1 id="statistics-title">Il tuo anno</h1></div><div id="statistics-content"></div></section>
+      <section id="section-cycles" class="section" aria-labelledby="cycles-title" hidden><div class="section-heading"><h1 id="cycles-title">Rotazioni</h1><button id="add-cycle" class="button primary">Nuova rotazione</button></div><div id="cycles-content"></div></section>
+      <section id="section-settings" class="section" aria-labelledby="settings-title" hidden><div class="section-heading"><h1 id="settings-title">Parametri</h1></div><div id="settings-content"></div></section>
+      <noscript><p class="notice danger">Per utilizzare il calendario e il calcolo locale devi attivare JavaScript. Nessun dato viene inviato a un server.</p></noscript>
+    </main>
+  </div>
+  <dialog id="editor-dialog" class="sheet" aria-labelledby="dialog-title"><div class="dialog-header"><h2 id="dialog-title"></h2><button id="dialog-close" class="icon-button" aria-label="Chiudi finestra">×</button></div><div id="dialog-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
